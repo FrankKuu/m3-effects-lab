@@ -1,0 +1,27 @@
+__pycache__/
+node_modules/
+build/
+dist/
+output/
+web/bundle.js
+examples/
+creations/
+reference-library/Assets/
+reference-library/imports/
+web/assets/
+tools/inputs/
+*.m3
+*.m3a
+*.dds
+*.lvl0
+*.sc2assets
+
+# Bulk client extraction staging; curated dependencies live in reference-library.
+asset-extraction/
+
+# Portable reverse engineering tools and mutable Ghidra database
+reverse/tools/
+reverse/projects/
+reverse/state/
+reverse/tmp/
+reverse/logs/

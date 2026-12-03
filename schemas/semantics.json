@@ -1,0 +1,83 @@
+{
+  "build": "SC2 5.0.15.96516",
+  "method": "Static disassembly; official visual parity has NOT been verified",
+  "levels": {
+    "binary": "Observed machine-code behavior; not a blanket guarantee",
+    "schema": "Community layout/name only",
+    "unverified": "Meaning not established"
+  },
+  "routines": [
+    {
+      "role": "PAR_ reference fixup",
+      "editorRva": "0x1CBA750",
+      "clientRva": "0x13488B0",
+      "normalizedInstructionCount": 75
+    },
+    {
+      "role": "life curve scalar evaluator",
+      "editorRva": "0x1C95C40",
+      "clientRva": "0x1323610",
+      "normalizedInstructionCount": 192
+    },
+    {
+      "role": "simulation classification",
+      "editorRva": "0x1DB0980",
+      "clientRva": "0x142A000",
+      "normalizedInstructionCount": 27
+    },
+    {
+      "role": "CPU simulation",
+      "editorRva": "0x1C96670",
+      "clientRva": "0x1324040"
+    },
+    {
+      "role": "drawing constants",
+      "editorRva": "0x1C94980",
+      "clientRva": "0x1322350"
+    }
+  ],
+  "corrections": {
+    "additionalFlags.0x8": {
+      "canonicalName": "worldSpaceParticles",
+      "legacyName": "trailingEnabled",
+      "evidence": "editor 0x1C986A0 position branch; 0x1C94AEC matrix branch"
+    },
+    "unknownf21cc980": {
+      "canonicalName": "xAcceleration",
+      "offsetV24": "0xB0",
+      "evidence": "editor 0x1C96BF3"
+    },
+    "unknown54b2bb52": {
+      "canonicalName": "yAcceleration",
+      "offsetV24": "0xB4",
+      "evidence": "editor 0x1C96C06"
+    },
+    "rotationFlags.0x8": {
+      "canonicalName": "particleVelocityXYOnly",
+      "evidence": "editor 0x1BDBDF7..0x1BDBEA3"
+    },
+    "flags.0x10000000": {
+      "canonicalName": "forceCPUSimulation",
+      "evidence": "classification mask 0x10480003; name corroborated by Max importer"
+    },
+    "Bezier": {
+      "evidence": "editor 0x1C90900 converts serialized middle value to a control point"
+    },
+    "BezierTiming": {
+      "evidence": "editor 0x1BD7CC0..0x1BD7E63 also passes sizeAnimationMiddle to rotation/color Bezier preprocessing"
+    }
+  },
+  "renderer": {
+    "officialParityVerified": false,
+    "stepSeconds": 0.008333333333333333,
+    "randomGenerator": "LCG for repeatable Lab previews; NOT the recovered SC2 PRNG",
+    "limitations": [
+      "Advanced shapes, noise, force fields, collisions and model particles incomplete",
+      "Ribbon geometry is a basic preview, not full SC2 implementation",
+      "Materials use a subset of engine shading",
+      "Atlas boundaries, orientation and GPU shader parity unverified",
+      "No CASC reader; provide extracted textures",
+      "Authoring edits template emitters; arbitrary new topology/emitters not supported"
+    ]
+  }
+}

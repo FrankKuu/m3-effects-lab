@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"es2017","module":"esnext","lib":["es2020","dom"],"moduleResolution":"node","skipLibCheck":true,"strict":false,"allowJs":true},"include":["web","vendor/viewer/src"]}
